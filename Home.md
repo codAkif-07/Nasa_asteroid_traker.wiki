@@ -1,0 +1,3 @@
+Welcome to the Nasa_asteroid_traker wiki!
+In this project i will be trying to create a tracker using a variety of APIs. I will be pulling data from the NASA databases (open source) and using them to create an asteroid tracker to the best of my abilities. If you have any suggestions please feel free to help me out, I consider myself to be a beginner in coding and would love some insight from those that know more than me.
+Thank you!    :)
